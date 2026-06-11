@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+ 
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, Arial, sans-serif;
+  background: linear-gradient(to right, rgb(29, 29, 214), rgb(79, 140, 255));
+  color: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 520px;
+}
+
+.calculator-card {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 36px 32px;
+  box-shadow: 0 18px 42px rgba(13, 35, 82, 0.12);
+  border: 1px solid rgba(16, 64, 204, 0.08);
+}
+
+h1 {
+  margin: 0 0 12px;
+  text-align: center;
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  margin: 0 0 28px;
+  text-align: center;
+  color: #4d5a7f;
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.field-group {
+  margin-bottom: 22px;
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.field-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d1d9e6;
+  border-radius: 14px;
+  font-size: 1rem;
+  background: #fafbff;
+  color: #141d2e;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field-input:focus {
+  border-color: #017afd;
+  box-shadow: 0 0 0 4px rgba(1, 122, 253, 0.12);
+}
+
+.calculate-btn {
+  display: block;
+  width: 100%;
+  padding: 16px 18px;
+  border: none;
+  border-radius: 16px;
+  background-color: #017afd;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.18s ease, background-color 0.18s ease;
+}
+
+.calculate-btn:hover,
+.calculate-btn:focus-visible {
+  background-color: #0059d9;
+  transform: translateY(-1px);
+}
+
+.result-text {
+  margin-top: 26px;
+  min-height: 1.4em;
+  text-align: center;
+  font-size: 1.05rem;
+  color: #1c273b;
+  font-weight: 600;
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 16px;
+  }
+
+  .calculator-card {
+    padding: 22px 18px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .subtitle {
+    margin-bottom: 22px;
+  }
+
+  .field-input {
+    padding: 12px 14px;
+  }
+
+  .calculate-btn {
+    padding: 14px 16px;
+  }
+}
+
+@media (max-width: 380px) {
+  .calculator-card {
+    border-radius: 20px;
+    padding: 20px 16px;
+  }
+
+  h1 {
+    font-size: 1.45rem;
+  }
+
+  .field-label,
+  .subtitle,
+  .result-text {
+    font-size: 0.95rem;
+  }
+}
+

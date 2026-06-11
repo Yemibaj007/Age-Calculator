@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Age Calculator</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page-wrapper">
+
+    <div class="calculator-card">
+
+      <h1>Age Calculator</h1>
+
+      <p class="subtitle">
+        Enter your date of birth and a current date to calculate your age accurately.
+      </p>
+
+      <div class="field-group">
+        <label for="inputDOB" class="field-label">
+          Date of Birth
+        </label>
+
+        <input
+          type="date"
+          id="inputDOB"
+          class="field-input"
+          required
+        >
+      </div>
+
+      <div class="field-group">
+        <label for="cdate" class="field-label">
+          Current Date
+        </label>
+
+        <input
+          type="date"
+          id="cdate"
+          class="field-input"
+          required
+        >
+      </div>
+
+      <button
+        id="calculateBtn"
+        class="calculate-btn"
+        type="button"
+      >
+        Calculate Age
+      </button>
+
+      <p id="currentAge" class="result-text"></p>
+
+    </div>
+
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
